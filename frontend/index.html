@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AudioExtract — Video to Audio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="/" class="brand">
+        <div class="brand-icon">♫</div>
+        <span>Audio<span class="gold">Extract</span></span>
+    </a>
+    <div class="local-badge">
+        <span class="status-dot"></span>
+        LOCAL PROCESSING
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <div class="eyebrow">SIMPLE. FAST. PRIVATE.</div>
+        <h1>Video to <span>Audio.</span></h1>
+        <p>Extract high-quality audio from your videos in seconds.</p>
+    </section>
+
+    <section class="converter-card">
+
+        <div class="card-heading">
+            <div>
+                <h2>Upload your video</h2>
+                <p>Choose a video to get started.</p>
+            </div>
+            <div class="file-icon">MP4</div>
+        </div>
+
+        <div class="drop-zone" id="dropZone">
+            <input type="file" id="videoInput" accept="video/*,.mkv,.avi,.mov,.webm,.wmv,.3gp" hidden>
+
+            <div class="upload-icon">↑</div>
+            <h3>Drag & drop your video</h3>
+            <p>or <button type="button" id="browseBtn" class="text-btn">browse files</button></p>
+            <div class="formats">MP4 · MOV · MKV · AVI · WEBM</div>
+        </div>
+
+        <div class="file-info hidden" id="fileInfo">
+            <div class="video-symbol">▶</div>
+            <div class="file-details">
+                <strong id="fileName">video.mp4</strong>
+                <span id="fileSize">0 MB</span>
+            </div>
+            <button type="button" class="remove-btn" id="removeBtn" title="Remove video">✕</button>
+        </div>
+
+        <div class="video-preview hidden" id="previewBox">
+            <video id="videoPreview" controls></video>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="section-label">
+            <h3>Output format</h3>
+            <span>Choose your preferred format</span>
+        </div>
+
+        <div class="format-options">
+            <button class="format-option active" data-format="mp3" type="button">
+                <div class="format-top">
+                    <strong>MP3</strong>
+                    <span class="radio"></span>
+                </div>
+                <span>Compressed audio</span>
+                <small>Smaller file size</small>
+            </button>
+
+            <button class="format-option" data-format="wav" type="button">
+                <div class="format-top">
+                    <strong>WAV</strong>
+                    <span class="radio"></span>
+                </div>
+                <span>Uncompressed audio</span>
+                <small>Preserves decoded audio quality</small>
+            </button>
+        </div>
+
+        <button class="extract-btn" id="extractBtn" disabled>
+            <span id="buttonText">Extract Audio</span>
+            <span id="buttonArrow">→</span>
+        </button>
+
+        <div class="progress-area hidden" id="progressArea">
+            <div class="progress-heading">
+                <span id="progressText">Processing your video...</span>
+                <span class="spinner"></span>
+            </div>
+            <div class="progress-track">
+                <div class="progress-bar"></div>
+            </div>
+            <p>Keep this page open while your audio is being extracted.</p>
+        </div>
+
+        <div class="error-message hidden" id="errorMessage"></div>
+
+        <div class="success-area hidden" id="successArea">
+            <div class="success-icon">✓</div>
+            <div>
+                <strong>Audio extracted successfully!</strong>
+                <p id="successDetails">Your audio is ready.</p>
+            </div>
+            <a id="downloadBtn" class="download-btn" href="#">↓ Download Audio</a>
+        </div>
+
+    </section>
+
+    <section class="features">
+        <div>
+            <span>01</span>
+            <h3>Easy to use</h3>
+            <p>Upload and extract in a few clicks.</p>
+        </div>
+        <div>
+            <span>02</span>
+            <h3>Private</h3>
+            <p>Files stay on your own computer.</p>
+        </div>
+        <div>
+            <span>03</span>
+            <h3>Two formats</h3>
+            <p>Choose MP3 or WAV.</p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <span>AudioExtract © 2026</span>
+    <span>Made for simple audio extraction.</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
